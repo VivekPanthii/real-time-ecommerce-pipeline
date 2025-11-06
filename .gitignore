@@ -1,0 +1,7 @@
+myvenv
+
+kafka_stream/logs
+
+
+__pycache__/
+*.pyc

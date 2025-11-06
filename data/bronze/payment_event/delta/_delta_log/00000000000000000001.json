@@ -1,0 +1,2 @@
+{"commitInfo":{"timestamp":1762417500977,"operation":"STREAMING UPDATE","operationParameters":{"outputMode":"Append","queryId":"838be660-00fd-46bb-99f1-bd53a5db0638","epochId":"1"},"readVersion":0,"isolationLevel":"Serializable","isBlindAppend":true,"operationMetrics":{"numRemovedFiles":"0","numAddedFiles":"0","numOutputRows":"0","numOutputBytes":"1569"},"engineInfo":"Apache-Spark/4.0.1 Delta-Lake/4.0.0","txnId":"7b53b837-8f42-43a2-bbe0-c86ff1d295b1"}}
+{"txn":{"appId":"838be660-00fd-46bb-99f1-bd53a5db0638","version":1,"lastUpdated":1762417500952}}
