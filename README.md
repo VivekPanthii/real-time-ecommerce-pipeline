@@ -35,6 +35,9 @@ Gold Layer (Business Analytics → Delta Lake)
 Streamlit Dashboard (Real-time Visualization)
 ```
 
+![Real-Time E-Commerce Dashboard](./e_commerce.jpg)
+
+
 ## ✨ Features
 
 - **Real-time Data Generation**: Synthetic e-commerce events including clicks, purchases, payments, and shipments
