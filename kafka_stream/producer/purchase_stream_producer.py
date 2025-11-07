@@ -3,6 +3,8 @@ import os
 import logging
 from logging.handlers import RotatingFileHandler
 from ..producer.kafka_config import create_producer
+from ..data_generator.clickstream import generate_click_event
+from ..data_generator.purchase_events import generate_purchase_events
 
 BASE_DIR = "/home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/kafka_stream/logs"
 LOG_FILE = os.path.join(BASE_DIR, "purchase.log")
@@ -43,5 +45,12 @@ def stream_purchase_events(purchase_events):
         producer.close()
 
 
+
 if __name__=="__main__":
-    stream_purchase_events()
+    click_events=generate_click_event()
+    purchase_events=generate_purchase_events(click_events)
+
+
+# click_events=generate_click_event()
+# purchase_events=generate_purchase_events(click_events)
+# stream_purchase_events(purchase_events)

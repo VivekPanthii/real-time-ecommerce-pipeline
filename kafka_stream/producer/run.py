@@ -1,11 +1,11 @@
-from .click_stream_producer import stream_click_events
-from ..data_generator.clickstream import generate_click_event
-from ..data_generator.purchase_events import generate_purchase_events
-from ..data_generator.payment_events import generate_payment_events
-from ..data_generator.shipment_events import generate_shipment_events
-from .purchase_stream_producer import stream_purchase_events
-from .payment_stream_producer import stream_payment_events
-from .shipment_stream_producer import stream_shipment_events
+from kafka_stream.producer.click_stream_producer import stream_click_events
+from kafka_stream.data_generator.clickstream import generate_click_event
+from kafka_stream.data_generator.purchase_events import generate_purchase_events
+from kafka_stream.data_generator.payment_events import generate_payment_events
+from kafka_stream.data_generator.shipment_events import generate_shipment_events
+from kafka_stream.producer.purchase_stream_producer import stream_purchase_events
+from kafka_stream.producer.payment_stream_producer import stream_payment_events
+from kafka_stream.producer.shipment_stream_producer import stream_shipment_events
 from multiprocessing import Process
 
 

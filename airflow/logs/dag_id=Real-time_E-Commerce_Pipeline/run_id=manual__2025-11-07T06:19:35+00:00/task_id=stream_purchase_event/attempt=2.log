@@ -1,0 +1,211 @@
+{"timestamp":"2025-11-07T06:24:15.635444Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-07T06:24:15.635854Z","level":"info","event":"Filling up the DagBag from /home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/airflow/dags/real_time_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-07T06:24:15.900526Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]","logger":"kafka.conn","filename":"conn.py","lineno":396}
+{"timestamp":"2025-11-07T06:24:15.902989Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6","logger":"kafka.conn","filename":"conn.py","lineno":618}
+{"timestamp":"2025-11-07T06:24:15.903448Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.","logger":"kafka.conn","filename":"conn.py","lineno":457}
+{"timestamp":"2025-11-07T06:24:16.005910Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connecting> [IPv4 ('127.0.1.1', 9092)]>: connecting to vivekpanthi-Swift-SF514-55TA:9092 [('127.0.1.1', 9092) IPv4]","logger":"kafka.conn","filename":"conn.py","lineno":396}
+{"timestamp":"2025-11-07T06:24:16.006231Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connected> [IPv4 ('127.0.1.1', 9092)]>: Connection complete.","logger":"kafka.conn","filename":"conn.py","lineno":457}
+{"timestamp":"2025-11-07T06:24:16.006346Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. ","logger":"kafka.conn","filename":"conn.py","lineno":945}
+{"timestamp":"2025-11-07T06:24:16.008176Z","level":"error","event":"2025-11-07 12:09:16 | INFO | Sent Purchase Event: 3d193b49-b981-4c66-8392-70aad42a30df","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:16.008167Z","level":"info","event":"Sent Purchase Event: 3d193b49-b981-4c66-8392-70aad42a30df","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:18.770569Z","level":"error","event":"2025-11-07 12:09:18 | INFO | Sent Purchase Event: e3908754-4b3e-4f7e-87eb-53466aa70f83","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:18.770606Z","level":"info","event":"Sent Purchase Event: e3908754-4b3e-4f7e-87eb-53466aa70f83","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:20.490015Z","level":"error","event":"2025-11-07 12:09:20 | INFO | Sent Purchase Event: 68e9b3fe-db1d-4621-9492-f59e7f9f8e4f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:20.489988Z","level":"info","event":"Sent Purchase Event: 68e9b3fe-db1d-4621-9492-f59e7f9f8e4f","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:21.706053Z","level":"error","event":"2025-11-07 12:09:21 | INFO | Sent Purchase Event: 5cb2ed91-4ea1-4cb2-93f7-55ac8af85626","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:21.706029Z","level":"info","event":"Sent Purchase Event: 5cb2ed91-4ea1-4cb2-93f7-55ac8af85626","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:24.342239Z","level":"error","event":"2025-11-07 12:09:24 | INFO | Sent Purchase Event: 678ea816-adda-4a4e-aa0a-d68b6bd8918a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:24.342272Z","level":"info","event":"Sent Purchase Event: 678ea816-adda-4a4e-aa0a-d68b6bd8918a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:26.831036Z","level":"error","event":"2025-11-07 12:09:26 | INFO | Sent Purchase Event: bd1c224f-50b3-42a3-b820-6aebbd4ffc2b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:26.830521Z","level":"info","event":"Sent Purchase Event: bd1c224f-50b3-42a3-b820-6aebbd4ffc2b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:28.753808Z","level":"error","event":"2025-11-07 12:09:28 | INFO | Sent Purchase Event: ad13244f-0262-45a5-aaa9-a2ea0a9dedae","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:28.753694Z","level":"info","event":"Sent Purchase Event: ad13244f-0262-45a5-aaa9-a2ea0a9dedae","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:30.759828Z","level":"error","event":"2025-11-07 12:09:30 | INFO | Sent Purchase Event: 8eebb3f3-e25b-497a-8b8b-9b904941061c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:30.759807Z","level":"info","event":"Sent Purchase Event: 8eebb3f3-e25b-497a-8b8b-9b904941061c","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:33.127224Z","level":"error","event":"2025-11-07 12:09:33 | INFO | Sent Purchase Event: ab61c652-681e-4f08-9008-ec9dac3fa1f3","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:33.127161Z","level":"info","event":"Sent Purchase Event: ab61c652-681e-4f08-9008-ec9dac3fa1f3","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:35.435689Z","level":"error","event":"2025-11-07 12:09:35 | INFO | Sent Purchase Event: f719c80c-6e34-449c-9672-d1c5c0b17333","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:35.435660Z","level":"info","event":"Sent Purchase Event: f719c80c-6e34-449c-9672-d1c5c0b17333","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:36.791101Z","level":"error","event":"2025-11-07 12:09:36 | INFO | Sent Purchase Event: 3cd7bae1-1b7b-422e-86ac-d4c5c8e49915","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:36.791021Z","level":"info","event":"Sent Purchase Event: 3cd7bae1-1b7b-422e-86ac-d4c5c8e49915","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:39.441105Z","level":"error","event":"2025-11-07 12:09:39 | INFO | Sent Purchase Event: 83524a86-b2f9-45e9-ae45-17b54c3f80f6","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:39.441063Z","level":"info","event":"Sent Purchase Event: 83524a86-b2f9-45e9-ae45-17b54c3f80f6","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:42.163290Z","level":"error","event":"2025-11-07 12:09:42 | INFO | Sent Purchase Event: f6632254-4717-4af3-a6cd-4414be1ffe78","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:42.163241Z","level":"info","event":"Sent Purchase Event: f6632254-4717-4af3-a6cd-4414be1ffe78","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:44.672079Z","level":"error","event":"2025-11-07 12:09:44 | INFO | Sent Purchase Event: 53221bad-74d5-4436-803c-49a4df3c8bad","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:44.672135Z","level":"info","event":"Sent Purchase Event: 53221bad-74d5-4436-803c-49a4df3c8bad","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:45.791814Z","level":"error","event":"2025-11-07 12:09:45 | INFO | Sent Purchase Event: 442ff46e-533b-4f41-92e7-7f1f04a3a554","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:45.791788Z","level":"info","event":"Sent Purchase Event: 442ff46e-533b-4f41-92e7-7f1f04a3a554","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:48.424382Z","level":"error","event":"2025-11-07 12:09:48 | INFO | Sent Purchase Event: 3ace064f-e981-4123-8d8a-9c304b80a57f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:48.424343Z","level":"info","event":"Sent Purchase Event: 3ace064f-e981-4123-8d8a-9c304b80a57f","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:51.202320Z","level":"error","event":"2025-11-07 12:09:51 | INFO | Sent Purchase Event: d3eeb9f6-8539-41eb-b903-68dcd2630436","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:51.202350Z","level":"info","event":"Sent Purchase Event: d3eeb9f6-8539-41eb-b903-68dcd2630436","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:53.435017Z","level":"error","event":"2025-11-07 12:09:53 | INFO | Sent Purchase Event: bc4fc46b-7b48-4945-a180-adaf6daf922a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:53.435030Z","level":"info","event":"Sent Purchase Event: bc4fc46b-7b48-4945-a180-adaf6daf922a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:56.412268Z","level":"error","event":"2025-11-07 12:09:56 | INFO | Sent Purchase Event: c6ef2ad9-1501-444a-a05d-29723b22e8c5","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:56.412313Z","level":"info","event":"Sent Purchase Event: c6ef2ad9-1501-444a-a05d-29723b22e8c5","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:24:58.678101Z","level":"error","event":"2025-11-07 12:09:58 | INFO | Sent Purchase Event: 187c388f-06c7-4605-abaf-30e21f5c3ad8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:58.678113Z","level":"info","event":"Sent Purchase Event: 187c388f-06c7-4605-abaf-30e21f5c3ad8","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:00.397713Z","level":"error","event":"2025-11-07 12:10:00 | INFO | Sent Purchase Event: a45df477-2e54-443c-99a3-f62c1805fc21","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:00.397684Z","level":"info","event":"Sent Purchase Event: a45df477-2e54-443c-99a3-f62c1805fc21","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:03.296181Z","level":"error","event":"2025-11-07 12:10:03 | INFO | Sent Purchase Event: 8d169d11-3f48-44af-a5c3-eddffbc2096c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:03.296031Z","level":"info","event":"Sent Purchase Event: 8d169d11-3f48-44af-a5c3-eddffbc2096c","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:04.967462Z","level":"error","event":"2025-11-07 12:10:04 | INFO | Sent Purchase Event: 9bd4cede-1ea7-43f3-ba7b-a3ecee71bfbc","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:04.967362Z","level":"info","event":"Sent Purchase Event: 9bd4cede-1ea7-43f3-ba7b-a3ecee71bfbc","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:06.753499Z","level":"error","event":"2025-11-07 12:10:06 | INFO | Sent Purchase Event: 0ed4beb4-d13c-40d4-bc81-06e4de9ef111","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:06.753470Z","level":"info","event":"Sent Purchase Event: 0ed4beb4-d13c-40d4-bc81-06e4de9ef111","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:09.146751Z","level":"error","event":"2025-11-07 12:10:09 | INFO | Sent Purchase Event: 1a18484d-d7bc-4cf0-ac8d-a4a242ecf7ad","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:09.146701Z","level":"info","event":"Sent Purchase Event: 1a18484d-d7bc-4cf0-ac8d-a4a242ecf7ad","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:10.999190Z","level":"error","event":"2025-11-07 12:10:10 | INFO | Sent Purchase Event: a2f9cb5c-3b64-461b-84be-0bbe5c853747","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:10.999158Z","level":"info","event":"Sent Purchase Event: a2f9cb5c-3b64-461b-84be-0bbe5c853747","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:13.431761Z","level":"error","event":"2025-11-07 12:10:13 | INFO | Sent Purchase Event: ff492401-c286-4d22-bf9d-33b03a74f91b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:13.431704Z","level":"info","event":"Sent Purchase Event: ff492401-c286-4d22-bf9d-33b03a74f91b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:15.675218Z","level":"error","event":"2025-11-07 12:10:15 | INFO | Sent Purchase Event: 49ccc5fe-9b92-41e5-8e53-12b1df29aba8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:15.675144Z","level":"info","event":"Sent Purchase Event: 49ccc5fe-9b92-41e5-8e53-12b1df29aba8","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:16.938071Z","level":"error","event":"2025-11-07 12:10:16 | INFO | Sent Purchase Event: 15b0391f-bc6e-4e1d-8bfe-e3d3a6366000","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:16.938029Z","level":"info","event":"Sent Purchase Event: 15b0391f-bc6e-4e1d-8bfe-e3d3a6366000","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:19.725377Z","level":"error","event":"2025-11-07 12:10:19 | INFO | Sent Purchase Event: 21ab9c46-d849-4051-b413-d77d40407268","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:19.725370Z","level":"info","event":"Sent Purchase Event: 21ab9c46-d849-4051-b413-d77d40407268","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:20.898037Z","level":"error","event":"2025-11-07 12:10:20 | INFO | Sent Purchase Event: 38cd091b-2053-40ff-8096-10fd892f0ba9","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:20.897931Z","level":"info","event":"Sent Purchase Event: 38cd091b-2053-40ff-8096-10fd892f0ba9","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:22.191072Z","level":"error","event":"2025-11-07 12:10:22 | INFO | Sent Purchase Event: be2e027b-31b1-4dd7-9d2c-8503d8bf64ad","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:22.190989Z","level":"info","event":"Sent Purchase Event: be2e027b-31b1-4dd7-9d2c-8503d8bf64ad","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:24.226950Z","level":"error","event":"2025-11-07 12:10:24 | INFO | Sent Purchase Event: 963a799d-121f-4053-be6d-88801cfd34d5","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:24.226924Z","level":"info","event":"Sent Purchase Event: 963a799d-121f-4053-be6d-88801cfd34d5","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:26.420802Z","level":"error","event":"2025-11-07 12:10:26 | INFO | Sent Purchase Event: a38fba3b-f088-491a-a839-a4769c4817c0","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:26.420695Z","level":"info","event":"Sent Purchase Event: a38fba3b-f088-491a-a839-a4769c4817c0","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:27.547456Z","level":"error","event":"2025-11-07 12:10:27 | INFO | Sent Purchase Event: d7f93aaa-f70b-45a6-b784-efbe4d679553","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:27.547435Z","level":"info","event":"Sent Purchase Event: d7f93aaa-f70b-45a6-b784-efbe4d679553","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:28.640613Z","level":"error","event":"2025-11-07 12:10:28 | INFO | Sent Purchase Event: 064cebbf-8f2a-478b-b4dc-111745a7f4c1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:28.640814Z","level":"info","event":"Sent Purchase Event: 064cebbf-8f2a-478b-b4dc-111745a7f4c1","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:30.621048Z","level":"error","event":"2025-11-07 12:10:30 | INFO | Sent Purchase Event: 94b1d36a-0c04-444a-b569-4c9937a61040","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:30.620962Z","level":"info","event":"Sent Purchase Event: 94b1d36a-0c04-444a-b569-4c9937a61040","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:33.405018Z","level":"error","event":"2025-11-07 12:10:33 | INFO | Sent Purchase Event: dae3c69b-a752-4ab7-9696-367d7c169001","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:33.404925Z","level":"info","event":"Sent Purchase Event: dae3c69b-a752-4ab7-9696-367d7c169001","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:35.229387Z","level":"error","event":"2025-11-07 12:10:35 | INFO | Sent Purchase Event: b6bb8986-2b3f-4842-bb79-191107551a58","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:35.229370Z","level":"info","event":"Sent Purchase Event: b6bb8986-2b3f-4842-bb79-191107551a58","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:37.517128Z","level":"error","event":"2025-11-07 12:10:37 | INFO | Sent Purchase Event: 283c2df9-eccf-4e10-95ab-fa9c25a61815","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:37.517112Z","level":"info","event":"Sent Purchase Event: 283c2df9-eccf-4e10-95ab-fa9c25a61815","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:39.227551Z","level":"error","event":"2025-11-07 12:10:39 | INFO | Sent Purchase Event: 169a0bea-e092-4fca-8860-1b53aecfc789","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:39.227518Z","level":"info","event":"Sent Purchase Event: 169a0bea-e092-4fca-8860-1b53aecfc789","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:42.118765Z","level":"error","event":"2025-11-07 12:10:42 | INFO | Sent Purchase Event: 466e840e-b84e-4923-b0e8-51e1b90b0952","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:42.118699Z","level":"info","event":"Sent Purchase Event: 466e840e-b84e-4923-b0e8-51e1b90b0952","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:43.723437Z","level":"error","event":"2025-11-07 12:10:43 | INFO | Sent Purchase Event: d02dafc4-4d00-4f87-b425-affb0a69ae48","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:43.723416Z","level":"info","event":"Sent Purchase Event: d02dafc4-4d00-4f87-b425-affb0a69ae48","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:45.141383Z","level":"error","event":"2025-11-07 12:10:45 | INFO | Sent Purchase Event: 49d42c76-66e6-4e1c-8c60-ac61714dbae5","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:45.141365Z","level":"info","event":"Sent Purchase Event: 49d42c76-66e6-4e1c-8c60-ac61714dbae5","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:47.645027Z","level":"error","event":"2025-11-07 12:10:47 | INFO | Sent Purchase Event: d3e6b7b8-e7dc-4e9d-8370-0072a0ce001e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:47.644996Z","level":"info","event":"Sent Purchase Event: d3e6b7b8-e7dc-4e9d-8370-0072a0ce001e","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:49.587063Z","level":"error","event":"2025-11-07 12:10:49 | INFO | Sent Purchase Event: da665aa2-c24b-43c5-abed-6ac35089e22a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:49.587044Z","level":"info","event":"Sent Purchase Event: da665aa2-c24b-43c5-abed-6ac35089e22a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:50.821519Z","level":"error","event":"2025-11-07 12:10:50 | INFO | Sent Purchase Event: c9627cfb-e38c-4b0d-8e41-6efd679bafa1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:50.821471Z","level":"info","event":"Sent Purchase Event: c9627cfb-e38c-4b0d-8e41-6efd679bafa1","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:53.716696Z","level":"error","event":"2025-11-07 12:10:53 | INFO | Sent Purchase Event: f3081803-a827-44e5-8790-ca304481fe92","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:53.716664Z","level":"info","event":"Sent Purchase Event: f3081803-a827-44e5-8790-ca304481fe92","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:55.721733Z","level":"error","event":"2025-11-07 12:10:55 | INFO | Sent Purchase Event: 32960bc4-5d7a-457f-a619-8fba3b6a4a12","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:55.722064Z","level":"info","event":"Sent Purchase Event: 32960bc4-5d7a-457f-a619-8fba3b6a4a12","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:56.790530Z","level":"error","event":"2025-11-07 12:10:56 | INFO | Sent Purchase Event: 4529810e-be2a-4405-a75a-31243068290b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:56.790461Z","level":"info","event":"Sent Purchase Event: 4529810e-be2a-4405-a75a-31243068290b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:57.911327Z","level":"error","event":"2025-11-07 12:10:57 | INFO | Sent Purchase Event: 96cc3adf-5905-4f03-b94b-46b3c0ef93ef","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:57.911297Z","level":"info","event":"Sent Purchase Event: 96cc3adf-5905-4f03-b94b-46b3c0ef93ef","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:25:59.245494Z","level":"error","event":"2025-11-07 12:10:59 | INFO | Sent Purchase Event: 85c10820-a524-48bf-b5f1-ff1518bd422a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:59.245463Z","level":"info","event":"Sent Purchase Event: 85c10820-a524-48bf-b5f1-ff1518bd422a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:00.598542Z","level":"error","event":"2025-11-07 12:11:00 | INFO | Sent Purchase Event: d8ff90ac-7466-49b0-9307-fb23c9323aac","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:00.598514Z","level":"info","event":"Sent Purchase Event: d8ff90ac-7466-49b0-9307-fb23c9323aac","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:02.554079Z","level":"error","event":"2025-11-07 12:11:02 | INFO | Sent Purchase Event: bcf4bfd9-af4e-4dcd-b50e-f384e5aa4058","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:02.554054Z","level":"info","event":"Sent Purchase Event: bcf4bfd9-af4e-4dcd-b50e-f384e5aa4058","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:05.319336Z","level":"error","event":"2025-11-07 12:11:05 | INFO | Sent Purchase Event: b2ce91f0-c52f-422f-8cb4-65355892437b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:05.319614Z","level":"info","event":"Sent Purchase Event: b2ce91f0-c52f-422f-8cb4-65355892437b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:07.598695Z","level":"error","event":"2025-11-07 12:11:07 | INFO | Sent Purchase Event: d028477d-7bef-4af2-906c-5bbec3eb4ea2","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:07.598852Z","level":"info","event":"Sent Purchase Event: d028477d-7bef-4af2-906c-5bbec3eb4ea2","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:09.782450Z","level":"error","event":"2025-11-07 12:11:09 | INFO | Sent Purchase Event: e8e90542-b0bc-4926-9afc-deb12c4e4493","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:09.782421Z","level":"info","event":"Sent Purchase Event: e8e90542-b0bc-4926-9afc-deb12c4e4493","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:12.734003Z","level":"error","event":"2025-11-07 12:11:12 | INFO | Sent Purchase Event: 10763309-6cda-4f6d-a54e-e677e536806a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:12.733967Z","level":"info","event":"Sent Purchase Event: 10763309-6cda-4f6d-a54e-e677e536806a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:14.722183Z","level":"error","event":"2025-11-07 12:11:14 | INFO | Sent Purchase Event: 97cad930-336a-4be1-b7e6-722effd7975b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:14.722142Z","level":"info","event":"Sent Purchase Event: 97cad930-336a-4be1-b7e6-722effd7975b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:17.621841Z","level":"error","event":"2025-11-07 12:11:17 | INFO | Sent Purchase Event: 48c7fd15-780b-4b32-b8ea-794c6919477b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:17.621775Z","level":"info","event":"Sent Purchase Event: 48c7fd15-780b-4b32-b8ea-794c6919477b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:19.302117Z","level":"error","event":"2025-11-07 12:11:19 | INFO | Sent Purchase Event: db3e379b-caaa-4026-bedb-63dd470438bf","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:19.302016Z","level":"info","event":"Sent Purchase Event: db3e379b-caaa-4026-bedb-63dd470438bf","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:22.040358Z","level":"error","event":"2025-11-07 12:11:22 | INFO | Sent Purchase Event: 710ad74e-f15a-4509-91a0-d390d3c0c3d8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:22.040249Z","level":"info","event":"Sent Purchase Event: 710ad74e-f15a-4509-91a0-d390d3c0c3d8","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:24.704453Z","level":"error","event":"2025-11-07 12:11:24 | INFO | Sent Purchase Event: 5b19a419-7968-414f-a928-3064f65956bf","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:24.704368Z","level":"info","event":"Sent Purchase Event: 5b19a419-7968-414f-a928-3064f65956bf","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:27.288500Z","level":"error","event":"2025-11-07 12:11:27 | INFO | Sent Purchase Event: fc1d6f0b-e413-493b-810a-cb168283269a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:27.288460Z","level":"info","event":"Sent Purchase Event: fc1d6f0b-e413-493b-810a-cb168283269a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:30.155126Z","level":"error","event":"2025-11-07 12:11:30 | INFO | Sent Purchase Event: 7366734c-37ae-4dd6-9569-b8ed664161e3","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:30.155101Z","level":"info","event":"Sent Purchase Event: 7366734c-37ae-4dd6-9569-b8ed664161e3","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:32.956161Z","level":"error","event":"2025-11-07 12:11:32 | INFO | Sent Purchase Event: d7e4a8dd-d7cc-4d16-a28c-bfc16eb42b3c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:32.956137Z","level":"info","event":"Sent Purchase Event: d7e4a8dd-d7cc-4d16-a28c-bfc16eb42b3c","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:34.220186Z","level":"error","event":"2025-11-07 12:11:34 | INFO | Sent Purchase Event: 2554a74b-2c09-4562-8004-dbdc3a3758ba","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:34.220209Z","level":"info","event":"Sent Purchase Event: 2554a74b-2c09-4562-8004-dbdc3a3758ba","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:37.038777Z","level":"error","event":"2025-11-07 12:11:37 | INFO | Sent Purchase Event: 0a8ce58f-4f84-4e93-b711-21f8e127218a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:37.038748Z","level":"info","event":"Sent Purchase Event: 0a8ce58f-4f84-4e93-b711-21f8e127218a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:38.082538Z","level":"error","event":"2025-11-07 12:11:38 | INFO | Sent Purchase Event: d7b171f1-cfb2-44f1-9783-ff539b8e6966","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:38.082513Z","level":"info","event":"Sent Purchase Event: d7b171f1-cfb2-44f1-9783-ff539b8e6966","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:39.330398Z","level":"error","event":"2025-11-07 12:11:39 | INFO | Sent Purchase Event: aba23ce3-b199-4b7a-9964-adf71b804c0d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:39.330372Z","level":"info","event":"Sent Purchase Event: aba23ce3-b199-4b7a-9964-adf71b804c0d","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:40.376807Z","level":"error","event":"2025-11-07 12:11:40 | INFO | Sent Purchase Event: b388c5f0-5278-4813-87e3-311b27a33137","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:40.377027Z","level":"info","event":"Sent Purchase Event: b388c5f0-5278-4813-87e3-311b27a33137","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:42.559446Z","level":"error","event":"2025-11-07 12:11:42 | INFO | Sent Purchase Event: b71dbc80-ebd3-4ab3-8ce0-3d5cfdf6ccf7","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:42.559418Z","level":"info","event":"Sent Purchase Event: b71dbc80-ebd3-4ab3-8ce0-3d5cfdf6ccf7","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:44.672821Z","level":"error","event":"2025-11-07 12:11:44 | INFO | Sent Purchase Event: c7e72d6a-9b86-4784-9ba2-733b39380171","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:44.672790Z","level":"info","event":"Sent Purchase Event: c7e72d6a-9b86-4784-9ba2-733b39380171","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:46.827051Z","level":"error","event":"2025-11-07 12:11:46 | INFO | Sent Purchase Event: 24c0c0c0-1af1-4d65-9c42-fc59852272a8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:46.827015Z","level":"info","event":"Sent Purchase Event: 24c0c0c0-1af1-4d65-9c42-fc59852272a8","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:47.926043Z","level":"error","event":"2025-11-07 12:11:47 | INFO | Sent Purchase Event: a266f4ad-db50-47e2-b928-aeca3b5318d7","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:47.926015Z","level":"info","event":"Sent Purchase Event: a266f4ad-db50-47e2-b928-aeca3b5318d7","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:50.730868Z","level":"error","event":"2025-11-07 12:11:50 | INFO | Sent Purchase Event: f3c777de-c32a-4832-a984-512cd1643fdd","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:50.730826Z","level":"info","event":"Sent Purchase Event: f3c777de-c32a-4832-a984-512cd1643fdd","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:51.828598Z","level":"error","event":"2025-11-07 12:11:51 | INFO | Sent Purchase Event: e4dbc3b9-f60a-458d-92e3-1d5601db556f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:51.828539Z","level":"info","event":"Sent Purchase Event: e4dbc3b9-f60a-458d-92e3-1d5601db556f","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:54.688755Z","level":"error","event":"2025-11-07 12:11:54 | INFO | Sent Purchase Event: 2ab0b246-5ab8-405f-8b81-ebc5a87dbc97","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:54.688664Z","level":"info","event":"Sent Purchase Event: 2ab0b246-5ab8-405f-8b81-ebc5a87dbc97","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:56.187670Z","level":"error","event":"2025-11-07 12:11:56 | INFO | Sent Purchase Event: 96722ac5-d62e-46e6-ad78-bb7d64dcdf16","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:56.187638Z","level":"info","event":"Sent Purchase Event: 96722ac5-d62e-46e6-ad78-bb7d64dcdf16","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:26:58.943289Z","level":"error","event":"2025-11-07 12:11:58 | INFO | Sent Purchase Event: 6536a8f3-d794-488f-9906-df39b9be0b77","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:26:58.943261Z","level":"info","event":"Sent Purchase Event: 6536a8f3-d794-488f-9906-df39b9be0b77","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:01.587536Z","level":"error","event":"2025-11-07 12:12:01 | INFO | Sent Purchase Event: 6e6e2512-99ba-411e-9422-f7962a07570a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:01.587596Z","level":"info","event":"Sent Purchase Event: 6e6e2512-99ba-411e-9422-f7962a07570a","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:03.029849Z","level":"error","event":"2025-11-07 12:12:03 | INFO | Sent Purchase Event: 922d19ca-c261-4e01-ae11-9431fb5d7fcb","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:03.030175Z","level":"info","event":"Sent Purchase Event: 922d19ca-c261-4e01-ae11-9431fb5d7fcb","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:05.159551Z","level":"error","event":"2025-11-07 12:12:05 | INFO | Sent Purchase Event: 44e6a011-2922-4948-84e5-3452a6cda959","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:05.159532Z","level":"info","event":"Sent Purchase Event: 44e6a011-2922-4948-84e5-3452a6cda959","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:06.673754Z","level":"error","event":"2025-11-07 12:12:06 | INFO | Sent Purchase Event: 881087a7-754c-40f2-8dc2-359cdd06a0cb","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:06.673654Z","level":"info","event":"Sent Purchase Event: 881087a7-754c-40f2-8dc2-359cdd06a0cb","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:09.374996Z","level":"error","event":"2025-11-07 12:12:09 | INFO | Sent Purchase Event: 8cc8706c-9edf-4925-a098-abf23781018e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:09.374963Z","level":"info","event":"Sent Purchase Event: 8cc8706c-9edf-4925-a098-abf23781018e","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:10.995757Z","level":"error","event":"2025-11-07 12:12:10 | INFO | Sent Purchase Event: 8c947dc3-850c-4045-a26a-d8bcd594c38c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:10.996068Z","level":"info","event":"Sent Purchase Event: 8c947dc3-850c-4045-a26a-d8bcd594c38c","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:12.868810Z","level":"error","event":"2025-11-07 12:12:12 | INFO | Sent Purchase Event: 30ff8954-5698-4331-858f-f92a44ecc6e2","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:12.869225Z","level":"info","event":"Sent Purchase Event: 30ff8954-5698-4331-858f-f92a44ecc6e2","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:15.605058Z","level":"error","event":"2025-11-07 12:12:15 | INFO | Sent Purchase Event: 85180411-685b-48f6-b623-4eff0dc4a02c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:15.605014Z","level":"info","event":"Sent Purchase Event: 85180411-685b-48f6-b623-4eff0dc4a02c","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:17.842462Z","level":"error","event":"2025-11-07 12:12:17 | INFO | Sent Purchase Event: f49ed7c3-dd8d-4da5-86ba-cde6c9d1f06d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:17.842434Z","level":"info","event":"Sent Purchase Event: f49ed7c3-dd8d-4da5-86ba-cde6c9d1f06d","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:18.901591Z","level":"error","event":"2025-11-07 12:12:18 | INFO | Sent Purchase Event: e97d93ff-a18c-4202-9753-988bf6680438","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:18.901559Z","level":"info","event":"Sent Purchase Event: e97d93ff-a18c-4202-9753-988bf6680438","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:21.076209Z","level":"error","event":"2025-11-07 12:12:21 | INFO | Sent Purchase Event: d2e19569-5153-4e67-9e59-e34164fb99b2","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:21.076164Z","level":"info","event":"Sent Purchase Event: d2e19569-5153-4e67-9e59-e34164fb99b2","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:22.760836Z","level":"error","event":"2025-11-07 12:12:22 | INFO | Sent Purchase Event: 24dec43c-852e-4d07-aa95-7b1d47f43727","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:22.760789Z","level":"info","event":"Sent Purchase Event: 24dec43c-852e-4d07-aa95-7b1d47f43727","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:23.922237Z","level":"error","event":"2025-11-07 12:12:23 | INFO | Sent Purchase Event: 2b97415a-c0d5-46fe-a92d-68aa083ba11f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:23.922183Z","level":"info","event":"Sent Purchase Event: 2b97415a-c0d5-46fe-a92d-68aa083ba11f","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:26.068508Z","level":"error","event":"2025-11-07 12:12:26 | INFO | Sent Purchase Event: fb124fe4-6c7e-41e3-9315-633aaaad07ca","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:26.068390Z","level":"info","event":"Sent Purchase Event: fb124fe4-6c7e-41e3-9315-633aaaad07ca","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:28.166585Z","level":"error","event":"2025-11-07 12:12:28 | INFO | Sent Purchase Event: fc4ab5eb-fd91-4d1f-82d9-1e38c67e73fd","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:28.166562Z","level":"info","event":"Sent Purchase Event: fc4ab5eb-fd91-4d1f-82d9-1e38c67e73fd","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:29.340696Z","level":"error","event":"2025-11-07 12:12:29 | INFO | Sent Purchase Event: d63d237d-f299-4ea8-8ff3-0f8312e7028b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:29.340665Z","level":"info","event":"Sent Purchase Event: d63d237d-f299-4ea8-8ff3-0f8312e7028b","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:31.443285Z","level":"error","event":"2025-11-07 12:12:31 | INFO | Sent Purchase Event: 14bb746f-98bb-46e3-b1de-ae71e3d86071","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:31.443267Z","level":"info","event":"Sent Purchase Event: 14bb746f-98bb-46e3-b1de-ae71e3d86071","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:33.044680Z","level":"error","event":"2025-11-07 12:12:33 | INFO | Sent Purchase Event: 6e85b263-f668-4001-bdff-0b30ab6d7b37","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:33.044655Z","level":"info","event":"Sent Purchase Event: 6e85b263-f668-4001-bdff-0b30ab6d7b37","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:34.583108Z","level":"error","event":"2025-11-07 12:12:34 | INFO | Sent Purchase Event: d283d5df-d1ee-4a83-b8b3-178d4bd4ddb4","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:34.583082Z","level":"info","event":"Sent Purchase Event: d283d5df-d1ee-4a83-b8b3-178d4bd4ddb4","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":34}
+{"timestamp":"2025-11-07T06:27:36.303414Z","level":"error","event":"2025-11-07 12:12:36 | INFO | Closing Producer","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:27:36.303387Z","level":"info","event":"Closing Producer","logger":"purchase_logger","filename":"purchase_stream_producer.py","lineno":42}
+{"timestamp":"2025-11-07T06:27:36.303522Z","level":"info","event":"<KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.","logger":"kafka.producer.kafka","filename":"kafka.py","lineno":629}
+{"timestamp":"2025-11-07T06:27:36.303673Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connected> [IPv4 ('127.0.1.1', 9092)]>: Closing connection. ","logger":"kafka.conn","filename":"conn.py","lineno":945}
+{"timestamp":"2025-11-07T06:27:36.303998Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}

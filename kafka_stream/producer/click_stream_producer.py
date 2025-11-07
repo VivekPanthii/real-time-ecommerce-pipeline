@@ -49,4 +49,8 @@ def stream_click_events(click_event):
 
 
 if __name__ =="__main__":
-    stream_click_events()
+     click_events=generate_click_event()
+     stream_click_events(click_events)
+
+# click_events=generate_click_event()
+# stream_click_events(click_events)

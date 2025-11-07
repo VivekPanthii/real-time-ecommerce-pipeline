@@ -3,7 +3,6 @@ from pyspark.sql.functions import *
 import os
 
 root_dir=os.getcwd()
-print(root_dir)
 
 
 spark=spark_configuration()
@@ -14,7 +13,6 @@ def silver_stream():
 
         for delta in bronze_delta:
                 bronze_delta_path=os.path.join(root_dir,"data","bronze",delta,"delta")
-                print(bronze_delta_path)
 
                 silver_delta_path=os.path.join(root_dir,"data","silver",delta,"delta")
                 silver_checkpoint_path=os.path.join(root_dir,"data","silver",delta,"checkpoint")
@@ -28,7 +26,7 @@ def silver_stream():
                                 .option("startingOffsets", "earliest") \
                                 .load(bronze_delta_path)
                 
-
+                #Clean Data here using if would be better for specific column
                 df_cleaned=df_bronze.dropDuplicates()
                 query=df_cleaned.writeStream\
                         .format("delta")\

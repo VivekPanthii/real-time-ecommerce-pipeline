@@ -1,0 +1,199 @@
+{"timestamp":"2025-11-07T06:24:15.664041Z","level":"info","event":"DAG bundles loaded: dags-folder","logger":"airflow.dag_processing.bundles.manager.DagBundlesManager","filename":"manager.py","lineno":179}
+{"timestamp":"2025-11-07T06:24:15.664467Z","level":"info","event":"Filling up the DagBag from /home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/airflow/dags/real_time_pipeline.py","logger":"airflow.models.dagbag.DagBag","filename":"dagbag.py","lineno":593}
+{"timestamp":"2025-11-07T06:24:15.930432Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]","logger":"kafka.conn","filename":"conn.py","lineno":396}
+{"timestamp":"2025-11-07T06:24:15.931564Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <checking_api_versions_recv> [IPv4 ('127.0.0.1', 9092)]>: Broker version identified as 2.6","logger":"kafka.conn","filename":"conn.py","lineno":618}
+{"timestamp":"2025-11-07T06:24:15.932420Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Connection complete.","logger":"kafka.conn","filename":"conn.py","lineno":457}
+{"timestamp":"2025-11-07T06:24:16.034089Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connecting> [IPv4 ('127.0.1.1', 9092)]>: connecting to vivekpanthi-Swift-SF514-55TA:9092 [('127.0.1.1', 9092) IPv4]","logger":"kafka.conn","filename":"conn.py","lineno":396}
+{"timestamp":"2025-11-07T06:24:16.034324Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connected> [IPv4 ('127.0.1.1', 9092)]>: Connection complete.","logger":"kafka.conn","filename":"conn.py","lineno":457}
+{"timestamp":"2025-11-07T06:24:16.034407Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=bootstrap-0 host=localhost:9092 <connected> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. ","logger":"kafka.conn","filename":"conn.py","lineno":945}
+{"timestamp":"2025-11-07T06:24:16.035782Z","level":"error","event":"2025-11-07 12:09:16 | INFO | sent click: a43bf26c-b777-45fe-a1c7-c2de26282ce1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:16.035797Z","level":"info","event":"sent click: a43bf26c-b777-45fe-a1c7-c2de26282ce1","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:17.378300Z","level":"error","event":"2025-11-07 12:09:17 | INFO | sent click: 1d66f603-a97f-4e66-a889-11fd1ddd3422","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:17.378183Z","level":"info","event":"sent click: 1d66f603-a97f-4e66-a889-11fd1ddd3422","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:17.838389Z","level":"error","event":"2025-11-07 12:09:17 | INFO | sent click: b9ce1c2d-d081-4ef6-abed-23ecdc23aefd","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:17.838361Z","level":"info","event":"sent click: b9ce1c2d-d081-4ef6-abed-23ecdc23aefd","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:19.056211Z","level":"error","event":"2025-11-07 12:09:19 | INFO | sent click: 5db5aab1-b642-4380-b682-f008223d701a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:19.056166Z","level":"info","event":"sent click: 5db5aab1-b642-4380-b682-f008223d701a","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:19.444459Z","level":"error","event":"2025-11-07 12:09:19 | INFO | sent click: 5062ec4f-58d4-4576-8da1-6c4fbdbdd335","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:19.444488Z","level":"info","event":"sent click: 5062ec4f-58d4-4576-8da1-6c4fbdbdd335","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:19.811673Z","level":"error","event":"2025-11-07 12:09:19 | INFO | sent click: 07840560-cb80-4d18-b171-8bfab51f8e32","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:19.811638Z","level":"info","event":"sent click: 07840560-cb80-4d18-b171-8bfab51f8e32","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:20.811509Z","level":"error","event":"2025-11-07 12:09:20 | INFO | sent click: 43b19405-9add-4b42-a114-5233ea26a53c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:20.811492Z","level":"info","event":"sent click: 43b19405-9add-4b42-a114-5233ea26a53c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:22.126660Z","level":"error","event":"2025-11-07 12:09:22 | INFO | sent click: e41e0610-3eee-40ad-9e39-82e644b43f98","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:22.126692Z","level":"info","event":"sent click: e41e0610-3eee-40ad-9e39-82e644b43f98","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:22.993604Z","level":"error","event":"2025-11-07 12:09:22 | INFO | sent click: 9bd222b0-ba6e-47e7-8e08-b2f93d9f61de","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:22.993567Z","level":"info","event":"sent click: 9bd222b0-ba6e-47e7-8e08-b2f93d9f61de","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:24.389590Z","level":"error","event":"2025-11-07 12:09:24 | INFO | sent click: 172ef053-6ecf-4c86-8681-63931b92ecaa","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:24.389797Z","level":"info","event":"sent click: 172ef053-6ecf-4c86-8681-63931b92ecaa","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:25.801214Z","level":"error","event":"2025-11-07 12:09:25 | INFO | sent click: f2450110-7206-45af-9a65-42286d763ef9","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:25.801238Z","level":"info","event":"sent click: f2450110-7206-45af-9a65-42286d763ef9","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:26.890961Z","level":"error","event":"2025-11-07 12:09:26 | INFO | sent click: c2657003-41d3-4d2a-b7e1-b446145a5887","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:26.890908Z","level":"info","event":"sent click: c2657003-41d3-4d2a-b7e1-b446145a5887","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:28.246029Z","level":"error","event":"2025-11-07 12:09:28 | INFO | sent click: dca1816d-55cb-4f03-88a1-c8e282cb471c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:28.245907Z","level":"info","event":"sent click: dca1816d-55cb-4f03-88a1-c8e282cb471c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:29.633344Z","level":"error","event":"2025-11-07 12:09:29 | INFO | sent click: edfb62b8-57a0-4a8f-ad1c-424becdfdb56","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:29.633278Z","level":"info","event":"sent click: edfb62b8-57a0-4a8f-ad1c-424becdfdb56","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:30.138697Z","level":"error","event":"2025-11-07 12:09:30 | INFO | sent click: a3b39193-d9b1-41af-bd2e-0cb070495fda","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:30.138575Z","level":"info","event":"sent click: a3b39193-d9b1-41af-bd2e-0cb070495fda","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:30.599877Z","level":"error","event":"2025-11-07 12:09:30 | INFO | sent click: 07d1984d-3c69-40f9-9a0c-a3dafc2111ee","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:30.599736Z","level":"info","event":"sent click: 07d1984d-3c69-40f9-9a0c-a3dafc2111ee","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:31.076680Z","level":"error","event":"2025-11-07 12:09:31 | INFO | sent click: 05c85912-9e39-456f-a853-6862de3fdef1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:31.076988Z","level":"info","event":"sent click: 05c85912-9e39-456f-a853-6862de3fdef1","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:32.110264Z","level":"error","event":"2025-11-07 12:09:32 | INFO | sent click: 08dd6d76-bf6d-4f7c-986e-3a42d8dd980f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:32.110136Z","level":"info","event":"sent click: 08dd6d76-bf6d-4f7c-986e-3a42d8dd980f","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:32.922375Z","level":"error","event":"2025-11-07 12:09:32 | INFO | sent click: a1f27d25-c315-4844-83b5-c9fcb4617a29","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:32.922380Z","level":"info","event":"sent click: a1f27d25-c315-4844-83b5-c9fcb4617a29","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:33.261045Z","level":"error","event":"2025-11-07 12:09:33 | INFO | sent click: 07b97fd0-ac70-4a59-b6c2-9074f76ac6cc","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:33.260946Z","level":"info","event":"sent click: 07b97fd0-ac70-4a59-b6c2-9074f76ac6cc","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:34.619105Z","level":"error","event":"2025-11-07 12:09:34 | INFO | sent click: dfb19bed-58a8-4d57-8798-ee32ef5419ec","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:34.619042Z","level":"info","event":"sent click: dfb19bed-58a8-4d57-8798-ee32ef5419ec","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:36.103200Z","level":"error","event":"2025-11-07 12:09:36 | INFO | sent click: 829cc75d-fadc-4cd1-a347-705bac145a09","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:36.103150Z","level":"info","event":"sent click: 829cc75d-fadc-4cd1-a347-705bac145a09","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:36.635201Z","level":"error","event":"2025-11-07 12:09:36 | INFO | sent click: c46ceb1b-68a2-4c19-84ae-d865d5174ae1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:36.635130Z","level":"info","event":"sent click: c46ceb1b-68a2-4c19-84ae-d865d5174ae1","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:38.003196Z","level":"error","event":"2025-11-07 12:09:38 | INFO | sent click: f6d2b54c-b6b1-48b9-a1ff-16a64a69bacf","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:38.003210Z","level":"info","event":"sent click: f6d2b54c-b6b1-48b9-a1ff-16a64a69bacf","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:39.308157Z","level":"error","event":"2025-11-07 12:09:39 | INFO | sent click: b07a025b-7f40-4bf6-8269-361d43b8ee4c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:39.308085Z","level":"info","event":"sent click: b07a025b-7f40-4bf6-8269-361d43b8ee4c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:40.802656Z","level":"error","event":"2025-11-07 12:09:40 | INFO | sent click: 86a65189-4024-42d2-be5f-2289217a8abc","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:40.802604Z","level":"info","event":"sent click: 86a65189-4024-42d2-be5f-2289217a8abc","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:41.177448Z","level":"error","event":"2025-11-07 12:09:41 | INFO | sent click: 3f6cc8f6-2cc4-4275-9c67-52ed56f4459e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:41.177598Z","level":"info","event":"sent click: 3f6cc8f6-2cc4-4275-9c67-52ed56f4459e","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:42.541845Z","level":"error","event":"2025-11-07 12:09:42 | INFO | sent click: 5133709b-7a25-47cc-b6b5-08a202cb8ac9","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:42.541726Z","level":"info","event":"sent click: 5133709b-7a25-47cc-b6b5-08a202cb8ac9","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:43.151026Z","level":"error","event":"2025-11-07 12:09:43 | INFO | sent click: a771aa9d-a04c-4ff6-98ad-7ceb60bc48b5","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:43.150999Z","level":"info","event":"sent click: a771aa9d-a04c-4ff6-98ad-7ceb60bc48b5","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:44.158266Z","level":"error","event":"2025-11-07 12:09:44 | INFO | sent click: a2671167-2f1e-46c5-8cc5-95370ca25326","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:44.158115Z","level":"info","event":"sent click: a2671167-2f1e-46c5-8cc5-95370ca25326","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:45.131234Z","level":"error","event":"2025-11-07 12:09:45 | INFO | sent click: b4143cdb-e618-4b0c-a790-8145d15abd94","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:45.131199Z","level":"info","event":"sent click: b4143cdb-e618-4b0c-a790-8145d15abd94","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:46.218081Z","level":"error","event":"2025-11-07 12:09:46 | INFO | sent click: 33d956c8-e447-48b0-8741-6b733aeca514","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:46.218021Z","level":"info","event":"sent click: 33d956c8-e447-48b0-8741-6b733aeca514","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:47.596537Z","level":"error","event":"2025-11-07 12:09:47 | INFO | sent click: 2d23f05c-f78f-4aba-a4d6-df5a330236cb","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:47.596513Z","level":"info","event":"sent click: 2d23f05c-f78f-4aba-a4d6-df5a330236cb","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:47.917315Z","level":"error","event":"2025-11-07 12:09:47 | INFO | sent click: 94d6b33c-4ebc-4e2e-99a8-d8430a359843","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:47.917282Z","level":"info","event":"sent click: 94d6b33c-4ebc-4e2e-99a8-d8430a359843","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:48.499592Z","level":"error","event":"2025-11-07 12:09:48 | INFO | sent click: 56f3ff0b-0b49-414d-8ecb-7e34e9916f21","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:48.499531Z","level":"info","event":"sent click: 56f3ff0b-0b49-414d-8ecb-7e34e9916f21","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:49.769141Z","level":"error","event":"2025-11-07 12:09:49 | INFO | sent click: cedbaf9d-d7d5-4b9a-a296-f9f741cd3ffe","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:49.769366Z","level":"info","event":"sent click: cedbaf9d-d7d5-4b9a-a296-f9f741cd3ffe","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:50.587039Z","level":"error","event":"2025-11-07 12:09:50 | INFO | sent click: 3f1e1c16-8ae7-498b-955d-899542eb477e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:50.586989Z","level":"info","event":"sent click: 3f1e1c16-8ae7-498b-955d-899542eb477e","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:51.429352Z","level":"error","event":"2025-11-07 12:09:51 | INFO | sent click: aa20629e-27a3-406f-897a-5f97f04e1dba","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:51.429376Z","level":"info","event":"sent click: aa20629e-27a3-406f-897a-5f97f04e1dba","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:52.314130Z","level":"error","event":"2025-11-07 12:09:52 | INFO | sent click: 93e28714-e0ec-42d1-a705-74b801f39fc7","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:52.314012Z","level":"info","event":"sent click: 93e28714-e0ec-42d1-a705-74b801f39fc7","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:53.568193Z","level":"error","event":"2025-11-07 12:09:53 | INFO | sent click: 8323cd02-a8cc-47ea-8aec-f9d7ff88f88b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:53.568169Z","level":"info","event":"sent click: 8323cd02-a8cc-47ea-8aec-f9d7ff88f88b","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:54.072219Z","level":"error","event":"2025-11-07 12:09:54 | INFO | sent click: 03f00555-28f9-483c-be43-52c4c1cd3734","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:54.072199Z","level":"info","event":"sent click: 03f00555-28f9-483c-be43-52c4c1cd3734","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:55.426898Z","level":"error","event":"2025-11-07 12:09:55 | INFO | sent click: 1fefac03-68a6-4f9c-9ce8-7421612654a1","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:55.426868Z","level":"info","event":"sent click: 1fefac03-68a6-4f9c-9ce8-7421612654a1","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:56.557777Z","level":"error","event":"2025-11-07 12:09:56 | INFO | sent click: c5d41217-b060-4396-9e4f-7a73facfec1f","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:56.557744Z","level":"info","event":"sent click: c5d41217-b060-4396-9e4f-7a73facfec1f","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:58.031140Z","level":"error","event":"2025-11-07 12:09:58 | INFO | sent click: a972a4d4-2485-4fa0-a3c4-cc78c004cc09","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:58.031112Z","level":"info","event":"sent click: a972a4d4-2485-4fa0-a3c4-cc78c004cc09","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:58.393933Z","level":"error","event":"2025-11-07 12:09:58 | INFO | sent click: 550080ae-8280-456a-99fe-6d000fcfbf6c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:58.393885Z","level":"info","event":"sent click: 550080ae-8280-456a-99fe-6d000fcfbf6c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:24:59.809592Z","level":"error","event":"2025-11-07 12:09:59 | INFO | sent click: 2c261d62-fb82-4863-9362-0cdf4651ec60","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:24:59.810034Z","level":"info","event":"sent click: 2c261d62-fb82-4863-9362-0cdf4651ec60","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:01.073338Z","level":"error","event":"2025-11-07 12:10:01 | INFO | sent click: fe8578fc-f592-4c07-822e-41bbccd05d6b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:01.073264Z","level":"info","event":"sent click: fe8578fc-f592-4c07-822e-41bbccd05d6b","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:02.473654Z","level":"error","event":"2025-11-07 12:10:02 | INFO | sent click: 6d5f276c-26df-4074-9789-fc6a02b4dcdd","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:02.473643Z","level":"info","event":"sent click: 6d5f276c-26df-4074-9789-fc6a02b4dcdd","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:03.634946Z","level":"error","event":"2025-11-07 12:10:03 | INFO | sent click: 7bff88d6-1fe5-4625-92d7-5be5e8f782f8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:03.631898Z","level":"info","event":"sent click: 7bff88d6-1fe5-4625-92d7-5be5e8f782f8","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:05.038628Z","level":"error","event":"2025-11-07 12:10:05 | INFO | sent click: 2e1d5df1-fa63-42e8-8b7c-7278d75ae969","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:05.038586Z","level":"info","event":"sent click: 2e1d5df1-fa63-42e8-8b7c-7278d75ae969","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:05.369061Z","level":"error","event":"2025-11-07 12:10:05 | INFO | sent click: b919f22b-4d37-44ea-a2e5-b8710db1a3ee","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:05.368985Z","level":"info","event":"sent click: b919f22b-4d37-44ea-a2e5-b8710db1a3ee","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:06.166829Z","level":"error","event":"2025-11-07 12:10:06 | INFO | sent click: 97eda36b-6768-484d-8808-8fdc19494df7","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:06.166743Z","level":"info","event":"sent click: 97eda36b-6768-484d-8808-8fdc19494df7","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:07.177907Z","level":"error","event":"2025-11-07 12:10:07 | INFO | sent click: 180e4d0f-a91f-440c-bc8b-1b8ce8d3d9ea","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:07.177818Z","level":"info","event":"sent click: 180e4d0f-a91f-440c-bc8b-1b8ce8d3d9ea","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:08.546235Z","level":"error","event":"2025-11-07 12:10:08 | INFO | sent click: c94eace1-e59b-42fa-8fa3-d65258851c7a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:08.546067Z","level":"info","event":"sent click: c94eace1-e59b-42fa-8fa3-d65258851c7a","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:09.197479Z","level":"error","event":"2025-11-07 12:10:09 | INFO | sent click: 54dbdf3c-b649-4279-959d-b4a201a6b447","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:09.197391Z","level":"info","event":"sent click: 54dbdf3c-b649-4279-959d-b4a201a6b447","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:10.167430Z","level":"error","event":"2025-11-07 12:10:10 | INFO | sent click: b8bbaf62-f797-46b6-99d4-ae33d6000039","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:10.167324Z","level":"info","event":"sent click: b8bbaf62-f797-46b6-99d4-ae33d6000039","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:11.596279Z","level":"error","event":"2025-11-07 12:10:11 | INFO | sent click: 286f73a0-0669-4b06-a31e-5d5c0002da0d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:11.596267Z","level":"info","event":"sent click: 286f73a0-0669-4b06-a31e-5d5c0002da0d","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:12.962193Z","level":"error","event":"2025-11-07 12:10:12 | INFO | sent click: 7206b55a-5758-4e7e-a087-0b2e51bfbe2c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:12.962150Z","level":"info","event":"sent click: 7206b55a-5758-4e7e-a087-0b2e51bfbe2c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:13.936589Z","level":"error","event":"2025-11-07 12:10:13 | INFO | sent click: 7b4dcc9e-3bd0-43d0-b1d0-bd0e96d49dba","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:13.936552Z","level":"info","event":"sent click: 7b4dcc9e-3bd0-43d0-b1d0-bd0e96d49dba","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:14.684561Z","level":"error","event":"2025-11-07 12:10:14 | INFO | sent click: aad1717f-86be-44ec-b16e-de019c1c1399","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:14.684538Z","level":"info","event":"sent click: aad1717f-86be-44ec-b16e-de019c1c1399","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:15.536955Z","level":"error","event":"2025-11-07 12:10:15 | INFO | sent click: d87fbfc6-3ca1-4dc3-95d4-45380d7df98d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:15.536930Z","level":"info","event":"sent click: d87fbfc6-3ca1-4dc3-95d4-45380d7df98d","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:16.040482Z","level":"error","event":"2025-11-07 12:10:16 | INFO | sent click: 8955a49f-51ec-4dac-be70-a477c1d724e4","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:16.040459Z","level":"info","event":"sent click: 8955a49f-51ec-4dac-be70-a477c1d724e4","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:16.733130Z","level":"error","event":"2025-11-07 12:10:16 | INFO | sent click: ad74bb0e-ee49-4de5-8793-84de6771fc14","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:16.733113Z","level":"info","event":"sent click: ad74bb0e-ee49-4de5-8793-84de6771fc14","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:18.181396Z","level":"error","event":"2025-11-07 12:10:18 | INFO | sent click: ffc4e53f-328f-4694-a774-f3419af30db2","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:18.181699Z","level":"info","event":"sent click: ffc4e53f-328f-4694-a774-f3419af30db2","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:19.658625Z","level":"error","event":"2025-11-07 12:10:19 | INFO | sent click: b1b5b88c-13ad-4039-b0cd-7bd5749ea47b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:19.658539Z","level":"info","event":"sent click: b1b5b88c-13ad-4039-b0cd-7bd5749ea47b","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:20.760180Z","level":"error","event":"2025-11-07 12:10:20 | INFO | sent click: 5a996d44-51e3-43f4-9901-7a596e75f379","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:20.760485Z","level":"info","event":"sent click: 5a996d44-51e3-43f4-9901-7a596e75f379","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:21.829933Z","level":"error","event":"2025-11-07 12:10:21 | INFO | sent click: c708af3c-cafb-4ead-a6c2-b839d68a590a","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:21.829908Z","level":"info","event":"sent click: c708af3c-cafb-4ead-a6c2-b839d68a590a","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:23.136948Z","level":"error","event":"2025-11-07 12:10:23 | INFO | sent click: f773e45a-6b4f-4411-aa34-9f739555b08d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:23.137126Z","level":"info","event":"sent click: f773e45a-6b4f-4411-aa34-9f739555b08d","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:24.633008Z","level":"error","event":"2025-11-07 12:10:24 | INFO | sent click: 06e42ca4-5993-41c2-8292-e7abe1a0ccf4","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:24.632999Z","level":"info","event":"sent click: 06e42ca4-5993-41c2-8292-e7abe1a0ccf4","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:25.586710Z","level":"error","event":"2025-11-07 12:10:25 | INFO | sent click: 7db98b25-4a5c-46d1-b2fd-7a31e70fd419","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:25.586690Z","level":"info","event":"sent click: 7db98b25-4a5c-46d1-b2fd-7a31e70fd419","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:26.768795Z","level":"error","event":"2025-11-07 12:10:26 | INFO | sent click: f2ca799a-6c0f-4fe9-a580-60bb22c5ba8e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:26.768659Z","level":"info","event":"sent click: f2ca799a-6c0f-4fe9-a580-60bb22c5ba8e","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:28.184265Z","level":"error","event":"2025-11-07 12:10:28 | INFO | sent click: 0ea982e3-a4a5-4f72-99c6-a68e13eac8bc","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:28.184151Z","level":"info","event":"sent click: 0ea982e3-a4a5-4f72-99c6-a68e13eac8bc","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:28.958430Z","level":"error","event":"2025-11-07 12:10:28 | INFO | sent click: 504b6d30-f22e-472b-af41-00ea4f5a4901","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:28.958407Z","level":"info","event":"sent click: 504b6d30-f22e-472b-af41-00ea4f5a4901","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:29.758513Z","level":"error","event":"2025-11-07 12:10:29 | INFO | sent click: 48d9705d-4458-4196-8568-d15c81a03353","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:29.758463Z","level":"info","event":"sent click: 48d9705d-4458-4196-8568-d15c81a03353","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:30.186241Z","level":"error","event":"2025-11-07 12:10:30 | INFO | sent click: 1db9ada1-004c-406c-989a-f601050e4035","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:30.186137Z","level":"info","event":"sent click: 1db9ada1-004c-406c-989a-f601050e4035","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:30.948855Z","level":"error","event":"2025-11-07 12:10:30 | INFO | sent click: 3a583dfb-9086-4ef7-a983-349d06b89315","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:30.948833Z","level":"info","event":"sent click: 3a583dfb-9086-4ef7-a983-349d06b89315","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:32.330049Z","level":"error","event":"2025-11-07 12:10:32 | INFO | sent click: d87c3aa6-2187-4843-8192-f500f08e153b","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:32.330261Z","level":"info","event":"sent click: d87c3aa6-2187-4843-8192-f500f08e153b","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:33.454552Z","level":"error","event":"2025-11-07 12:10:33 | INFO | sent click: df1ce24f-bb35-4493-ae38-f0c98b82f37e","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:33.454455Z","level":"info","event":"sent click: df1ce24f-bb35-4493-ae38-f0c98b82f37e","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:34.916937Z","level":"error","event":"2025-11-07 12:10:34 | INFO | sent click: 146cf0f2-b2cb-49dc-a01e-ff718d4b17a8","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:34.916880Z","level":"info","event":"sent click: 146cf0f2-b2cb-49dc-a01e-ff718d4b17a8","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:35.264331Z","level":"error","event":"2025-11-07 12:10:35 | INFO | sent click: 8001e256-7757-44a8-af39-90ee6cacf7fd","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:35.264320Z","level":"info","event":"sent click: 8001e256-7757-44a8-af39-90ee6cacf7fd","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:35.678892Z","level":"error","event":"2025-11-07 12:10:35 | INFO | sent click: d7b164f5-5113-4bda-8912-7c6fc94c4413","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:35.678878Z","level":"info","event":"sent click: d7b164f5-5113-4bda-8912-7c6fc94c4413","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:36.721107Z","level":"error","event":"2025-11-07 12:10:36 | INFO | sent click: a8730ecd-96d3-4937-916a-9e1d38abe93d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:36.721061Z","level":"info","event":"sent click: a8730ecd-96d3-4937-916a-9e1d38abe93d","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:38.101865Z","level":"error","event":"2025-11-07 12:10:38 | INFO | sent click: 40c93552-9761-40e9-869f-b9300add6c91","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:38.101912Z","level":"info","event":"sent click: 40c93552-9761-40e9-869f-b9300add6c91","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:38.680287Z","level":"error","event":"2025-11-07 12:10:38 | INFO | sent click: cbde5f7b-0fdc-4713-8344-1c9ba9c5e846","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:38.680263Z","level":"info","event":"sent click: cbde5f7b-0fdc-4713-8344-1c9ba9c5e846","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:40.097886Z","level":"error","event":"2025-11-07 12:10:40 | INFO | sent click: 8e7ee7b6-7354-4266-93e2-98ceb85989c6","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:40.097858Z","level":"info","event":"sent click: 8e7ee7b6-7354-4266-93e2-98ceb85989c6","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:40.694146Z","level":"error","event":"2025-11-07 12:10:40 | INFO | sent click: 25296de1-d7b0-4759-bad4-43f2aac02cf4","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:40.694128Z","level":"info","event":"sent click: 25296de1-d7b0-4759-bad4-43f2aac02cf4","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:41.486304Z","level":"error","event":"2025-11-07 12:10:41 | INFO | sent click: e95a50ed-7782-4421-849d-835387535f5d","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:41.486249Z","level":"info","event":"sent click: e95a50ed-7782-4421-849d-835387535f5d","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:42.307384Z","level":"error","event":"2025-11-07 12:10:42 | INFO | sent click: 81d1db0f-506a-40ad-92d6-aaeda26031b5","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:42.307373Z","level":"info","event":"sent click: 81d1db0f-506a-40ad-92d6-aaeda26031b5","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:43.549499Z","level":"error","event":"2025-11-07 12:10:43 | INFO | sent click: 8ec04f4c-9cab-4a95-a49e-e434fbf4c74c","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:43.549841Z","level":"info","event":"sent click: 8ec04f4c-9cab-4a95-a49e-e434fbf4c74c","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:43.947390Z","level":"error","event":"2025-11-07 12:10:43 | INFO | sent click: d38fab72-08fc-45e5-9c4c-3667602299aa","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:43.947357Z","level":"info","event":"sent click: d38fab72-08fc-45e5-9c4c-3667602299aa","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:44.429067Z","level":"error","event":"2025-11-07 12:10:44 | INFO | sent click: 3e08f3bc-ff0f-4b69-8c12-c794839f2e41","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:44.429140Z","level":"info","event":"sent click: 3e08f3bc-ff0f-4b69-8c12-c794839f2e41","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:45.751755Z","level":"error","event":"2025-11-07 12:10:45 | INFO | sent click: 7998e9e5-0abb-4ab5-96db-bb1a395515b2","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:45.751709Z","level":"info","event":"sent click: 7998e9e5-0abb-4ab5-96db-bb1a395515b2","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:47.171662Z","level":"error","event":"2025-11-07 12:10:47 | INFO | sent click: 964a7e5c-abb0-4ec4-9052-e331efbb47d0","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:47.171612Z","level":"info","event":"sent click: 964a7e5c-abb0-4ec4-9052-e331efbb47d0","logger":"click_logger","filename":"click_stream_producer.py","lineno":38}
+{"timestamp":"2025-11-07T06:25:48.483817Z","level":"error","event":"2025-11-07 12:10:48 | INFO | Closing producer......","logger":"task.stderr"}
+{"timestamp":"2025-11-07T06:25:48.483745Z","level":"info","event":"Closing producer...... ","logger":"click_logger","filename":"click_stream_producer.py","lineno":47}
+{"timestamp":"2025-11-07T06:25:48.483854Z","level":"info","event":"<KafkaProducer client_id=kafka-python-producer-1 transactional_id=None>: Closing the Kafka producer with 9223372036.0 secs timeout.","logger":"kafka.producer.kafka","filename":"kafka.py","lineno":629}
+{"timestamp":"2025-11-07T06:25:48.483992Z","level":"info","event":"<BrokerConnection client_id=kafka-python-producer-1, node_id=0 host=vivekpanthi-Swift-SF514-55TA:9092 <connected> [IPv4 ('127.0.1.1', 9092)]>: Closing connection. ","logger":"kafka.conn","filename":"conn.py","lineno":945}
+{"timestamp":"2025-11-07T06:25:48.484399Z","level":"info","event":"Done. Returned value was: None","logger":"airflow.task.operators.airflow.providers.standard.operators.python.PythonOperator","filename":"python.py","lineno":215}
