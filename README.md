@@ -131,17 +131,17 @@ python3 -m kafka_stream.producer.run
 
 3. **Start Bronze Layer**
 ```bash
-python /home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/scripts/bronze.py
+python scripts/bronze.py
 ```
 
 4. **Start Silver Layer**
 ```bash
-python /home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/scripts/silver.py
+python scripts/silver.py
 ```
 
 5. **Start Gold Layer**
 ```bash
-python3 /home/vivekpanthi/DataEngineering/e_commerce_transaction_real_time_processing/scripts/gold.py
+python3 scripts/gold.py
 ```
 
 6. **Launch Streamlit Dashboard**
